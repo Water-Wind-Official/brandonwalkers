@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-200 -200 400 400" fill="none">
+  <defs>
+    <path id="star" fill="#ffdfab" d="M0-13Q1-1 10 0Q1 1 0 13Q-1 1-10 0Q-1-1 0-13"/>
+  </defs>
+  <g stroke="#ffdca7" stroke-width=".8">
+    <circle r="164" opacity=".65"/>
+    <circle r="174" stroke-dasharray="1 7" opacity=".8"/>
+    <circle r="187" opacity=".25"/>
+    <ellipse rx="198" ry="91" transform="rotate(-32)" opacity=".48"/>
+    <circle cx="133" cy="-96" r="6" fill="#10182d"/>
+  </g>
+  <use href="#star" x="-137" y="-90"/>
+  <use href="#star" x="142" y="122"/>
+  <use href="#star" y="-174"/>
+  <use href="#star" transform="translate(-177 60) scale(.55)"/>
+  <use href="#star" transform="translate(95 -146) scale(.55)"/>
+</svg>

@@ -50,24 +50,8 @@ import { projects } from "../data/portfolio";
       </details>
     </aside>
     <div>
-      <section class="resume-group" aria-labelledby="projects">
-        <h2 id="projects">Projects</h2>
-        <div class="project-grid featured-projects">
-          {projects.slice(0, 4).map((project, index) => (
-            <ProjectCard project={project} index={index} />
-          ))}
-        </div>
-      </section>
       <section class="resume-group" aria-labelledby="work-history">
         <h2 id="work-history">Work history</h2>
-        <article class="resume-entry">
-          <h3>TestOut Security Pro</h3>
-          <div class="entry-meta">
-            <span>Certification</span>
-            <span>2025</span>
-          </div>
-          <p>TestOut Security Pro</p>
-        </article>
         <article class="resume-entry">
           <h3>Warehouse Full Time Specialist</h3>
           <div class="entry-meta">
@@ -86,15 +70,14 @@ import { projects } from "../data/portfolio";
             <span>February 2024 — July 2026</span>
           </div>
           <p>
-            Quality assurance work alongside ongoing studies in Information
-            Technology and digital UX.
+            Conducted digital quality assurance evaluations.
           </p>
         </article>
         <article class="resume-entry">
           <h3>Assistant Store Manager</h3>
           <div class="entry-meta">
             <span>Zoner’s Pizza</span>
-            <span>July 2020 — March 2025</span>
+            <span>November 2019 — March 2025</span>
           </div>
           <ul>
             <li>Trained and managed a team of 14+ crew members.</li>
@@ -109,12 +92,11 @@ import { projects } from "../data/portfolio";
           <h3>Bachelor’s in Information Technology</h3>
           <div class="entry-meta">
             <span>Middle Georgia State University</span>
-            <span>March 2024 — Present</span>
+            <span>March 2024 — December 2026</span>
           </div>
           <ul>
-            <li>Third-year student with 100+ credits completed.</li>
-            <li>Specializing in digital UX.</li>
-            <li>Degree in progress.</li>
+            <li>Graduated December 2026 · GPA: 3.71</li>
+            <li>Digital UX</li>
           </ul>
         </article>
         <article class="resume-entry">
@@ -124,6 +106,20 @@ import { projects } from "../data/portfolio";
             <span>2012 — 2015</span>
           </div>
           <p>Microsoft Word and Microsoft PowerPoint certified.</p>
+        </article>
+      </section>
+      <section class="resume-group" aria-labelledby="certifications">
+        <h2 id="certifications">Certifications</h2>
+        <article class="resume-entry">
+          <h3>TestOut Ethical Hacker Pro</h3>
+          <div class="entry-meta">November 2026</div>
+        </article>
+        <article class="resume-entry">
+          <h3>TestOut Security Pro</h3>
+          <div class="entry-meta">July 2026</div>
+        </article>
+        <article class="resume-entry">
+          <h3>Electric Fork Lift Certification</h3>
         </article>
       </section>
       <section class="resume-group" aria-labelledby="skills">
@@ -137,6 +133,14 @@ import { projects } from "../data/portfolio";
           <span>Customer service</span>
           <span>Team leadership</span>
           <span>Quality assurance</span>
+        </div>
+      </section>
+      <section class="resume-group" aria-labelledby="projects">
+        <h2 id="projects">Projects</h2>
+        <div class="project-grid all-projects">
+          {projects.slice(0, 4).map((project, index) => (
+            <ProjectCard project={project} index={index} />
+          ))}
         </div>
       </section>
       <section class="resume-group" aria-labelledby="interests">

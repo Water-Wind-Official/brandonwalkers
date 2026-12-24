@@ -1460,3 +1460,135 @@ html[data-motion="paused"] .ocean-canvas {
     display: none;
   }
 }
+
+/* Celestial accents shared by the portrait and interior pages. */
+@media screen {
+  :root {
+    --starlight: #f6d7a4;
+    --muted: #b1c5d9;
+    --lilac: #c6bbff;
+  }
+  body {
+    background:
+      radial-gradient(ellipse at 100% 32%, #32235a52, transparent 34%),
+      radial-gradient(ellipse at 0% 70%, #092b4359, transparent 30%), var(--bg);
+  }
+  .brand-mark, .section-number > span, .page-heading .eyebrow,
+  .experience-row > svg, .portrait-caption svg { color: var(--starlight); }
+  .brand-mark { border-color: #f6d7a477; }
+  .brand-sub { font-size: 9px; }
+  .button-mint { background: linear-gradient(110deg, #aff3ff, #c5c4ff); }
+  .tide-accent {
+    font-family: Georgia, "Times New Roman", serif;
+    font-style: italic;
+    font-weight: 400;
+    letter-spacing: -.04em;
+    color: #b6ddff;
+  }
+  .page-heading { isolation: isolate; padding-block: clamp(58px, 7vw, 105px); }
+  .page-heading::after {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    top: 50%;
+    right: 0;
+    transform: translateY(-50%);
+    width: min(25vw, 350px);
+    aspect-ratio: 1;
+    background: url("/images/orbit.svg") center / contain no-repeat,
+      radial-gradient(circle at 55% 45%, #111d39 0 25%, transparent 25.5%),
+      radial-gradient(circle, #fff2db 0 25%, #a5bcff55 25.5%, transparent 65%);
+    pointer-events: none;
+  }
+  .resume-layout > div { min-width: 0; }
+  .resume-layout .project-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, max(265px, 40%)), 1fr)); }
+  .resume-aside { top: 120px; font-size: 14px; }
+  .resume-group > h2 { color: var(--starlight); }
+  .resume-entry { border-left: 1px solid #afbeff50; padding-left: 20px; }
+  .resume-entry .entry-meta { color: #b6ddff; }
+  .ocean-hero {
+    height: auto;
+    min-height: clamp(730px, 95svh, 1000px);
+    align-items: center;
+  }
+  .ocean-hero-content { padding-block: 145px; text-align: left; }
+  .ocean-vignette {
+    background: linear-gradient(90deg,#040b1cf5, #060c20ab 37%, transparent 65%),
+      linear-gradient(#090d23aa, transparent 42%, #060e2566 72%, var(--bg));
+  }
+  .ocean-hero-grid { grid-template-columns: 1.25fr 1fr; }
+  .hero-kicker, .ocean-actions { justify-content: flex-start; }
+  .hero-kicker { color: var(--starlight); letter-spacing: .16em; gap: 12px; font-size: 10px; }
+  .hero-kicker > span { background: currentColor; }
+  .ocean-hero h1 {
+    text-transform: none;
+    font-size: clamp(76px, 8.8vw, 134px);
+    line-height: .94;
+    margin-bottom: 20px;
+  }
+  .ocean-hero h1 > span:first-child { font-size: inherit; }
+  .ocean-hero h1 .hero-title-depth {
+    font: italic 400 1.12em/.94 Georgia, "Times New Roman", serif;
+    letter-spacing: -.055em;
+    background-image: linear-gradient(110deg, #ccf6ff, #b5caff 45%, #d8b6ff 72%);
+  }
+  .ocean-intro { margin-inline: 0; max-width: 44ch; text-wrap: balance; font-size: 17px; line-height: 1.65; }
+  .ocean-actions { flex-wrap: wrap; }
+  .about-portrait.hero-portrait {
+    width: 76%;
+    max-width: 355px;
+    margin: 0 auto;
+    border: none;
+    padding: 0;
+    background: transparent;
+    box-shadow: none;
+    isolation: isolate;
+  }
+  .hero-portrait::before {
+    content: "";
+    position: absolute;
+    inset: -16%;
+    background: url("/images/orbit.svg") center / contain no-repeat;
+    filter: drop-shadow(0 0 6px #ffc57899);
+    z-index: -1;
+  }
+  .hero-portrait img {
+    aspect-ratio: 1;
+    height: auto;
+    border-radius: 50%;
+    object-position: 50% 19%;
+    filter: none;
+    opacity: 1;
+    box-shadow: 0 0 55px #9984ff55;
+  }
+  .hero-portrait .portrait-caption {
+    position: absolute;
+    top: 118%;
+    width: 100%;
+    padding: 0;
+    justify-content: center;
+    gap: 10px;
+    font-size: 10px;
+    letter-spacing: .16em;
+    color: #fff;
+    text-shadow: 0 1px 6px #000;
+  }
+  .hero-depth-marker { display: none; }
+}
+@media screen and (max-width: 1000px) {
+  .page-heading::after { opacity: .2; right: -7%; }
+  .hero-kicker > span { display: none; }
+  .ocean-actions .button { padding-inline: 15px; gap: 8px; }
+}
+@media screen and (max-width: 800px) {
+  .ocean-hero-grid { grid-template-columns: 1fr; gap: 52px; }
+  .ocean-hero-content { padding-block: 125px 196px; text-align: center; }
+  .hero-kicker, .ocean-actions { justify-content: center; }
+  .hero-kicker { font-size: clamp(8px, 2.2vw, 10px); letter-spacing: .1em; margin-bottom: 18px; }
+  .ocean-hero h1 { font-size: clamp(60px, 16vw, 84px); }
+  .ocean-intro { margin-inline: auto; font-size: 15px; max-width: 38ch; }
+  .about-portrait.hero-portrait { width: min(53vw, 235px); }
+  .hero-portrait .portrait-caption { font-size: 8px; letter-spacing: .08em; }
+  .ocean-vignette { background: linear-gradient(#03091b88, #03091bd9 43%, #060e2544 65%, var(--bg) 94%); }
+  .page-heading::after { width: 180px; top: 25%; right: -55px; }
+}

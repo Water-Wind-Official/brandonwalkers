@@ -896,7 +896,7 @@ h3 {
 .experience-row > svg {
   color: #9f9caf;
 }
-.in-progress {
+.graduation {
   display: inline-block;
   font-family: var(--body);
   font-size: 9px;
@@ -1905,7 +1905,7 @@ html[data-motion="paused"] *::after {
   .experience-row p {
     font-size: 12px;
   }
-  .in-progress {
+  .graduation {
     display: block;
     margin: 7px 0 0;
   }
